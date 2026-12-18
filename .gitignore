@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.wav
+*.pt
+*.bin
+*.safetensors
+*.lnk
+history/
+models/
+runs/
+.env
